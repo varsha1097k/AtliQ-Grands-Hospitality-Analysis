@@ -89,4 +89,3 @@ Star schema: the fact tables connect to `dim_hotels`, `dim_rooms,` and `dim_date
 I'm **Varsha**, moving into data analytics from a sales background. I have completed the Codebasics Excel and Power BI courses and am building projects with Power Query, data modelling and DAX.
 
 [LinkedIn](www.linkedin.com/in/varsha-5268b92a7)
-
