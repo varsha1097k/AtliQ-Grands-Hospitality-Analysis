@@ -16,10 +16,13 @@ AtliQ Grands was losing market share and revenue to competitors in the luxury an
 - How much revenue is lost to cancellations and no-shows?
 
 ## Dashboard Preview
+![Dashboard page 1](dashboard%20-%201.png)
 
-> Add your dashboard screenshots here after uploading them to this repository.
->
-> `![Dashboard](dashboard-page-1.png)`
+![Dashboard page 2](dashboard%20-%202.png)
+
+![Dashboard page 3](dashboard%20-%203.png)
+
+![Dashboard page 4](dashboard%20-%204.png)
 
 ## Dataset
 
